@@ -1,7 +1,0 @@
-! cursor
-Xcursor.theme:      Vanilla-DMZ
-Xcursor.theme_core: true
-Xcursor.size:       0
-
-! base16 color theme
-#include "/usr/share/base16/xresources/base16-default.dark.256.xresources"
